@@ -1,4 +1,4 @@
-Module: **info**
+Module: **[info](https://github.com/Devs-On-Discord/DoDdy/tree/develop/info)**
 
 
 ### What is the announce feature about?
