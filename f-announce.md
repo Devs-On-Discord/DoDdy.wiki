@@ -1,7 +1,7 @@
 Module: **info**
 
 
-### What is the announcement feature about?
+### What is the announce feature about?
 
 The main idea is that **node** staff is able to write an announcement in a dedicated Discord channel on the **hub**. The bot then redirects that announcement to every announcement channel per **node**. 
 
