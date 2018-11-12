@@ -1,6 +1,3 @@
-Welcome to the DoDdy wiki!
-_It is currently aimed at new developers wanting to contribute, not users of the bot! **It might not contain detailed information on how to use the bot**, much rather on how to implement planned features. This might change in the future!_
-
 DoDdy is a software project launched by the **DevsOnDiscord** team, originally on the 4th December 2017 over at [this repository](https://github.com/IvanTheGreatDev/DevsOnDiscordBot).
 
 Due to a lack of planning and dedication, it got abandoned until the **DevsOnDiscord** team picked it up again in September 2018.
