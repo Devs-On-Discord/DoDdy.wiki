@@ -19,7 +19,7 @@ For the project, we are using Kotlin _(contributions in Java are allowed, though
 
 We are using Gradle modules to categorize features. To find out more about a single module, you can read the README file every feature-relevant module contains. Usually, it'll contain planned features and their detailed description, which are commands or event listeners. If you want to discuss the description of a feature or suggest a new feature altogether, you can do so on the [DoD discord server](https://discord.gg/WUnPvGM).
 
-That's it! If you're still not sure whether you understand the architecture, check out this little "test" (Currently only available for the [develop branch](https://github.com/Devs-On-Discord/DoDdy/tree/develop):
+That's it! If you're still not sure whether you understand the architecture, check out this little "test" (Currently only available for the [develop branch](https://github.com/Devs-On-Discord/DoDdy/tree/develop)):
 - Find the help commands README description
 [SOLUTION](https://github.com/Devs-On-Discord/DoDdy/tree/develop/support#help)
 - Find the Kotlin file defining the ban command
